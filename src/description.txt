@@ -1,0 +1,25 @@
+Date class:
+instance variables and constructor are straightforward
+
+the extend method starts by creating methods to easily track which months have 31 days (long) and 30 (short). simple
+then there's a for loop to deduct days based on the input. also simple
+this is where the simplicity ends and where if statement hell begins:
+the first two makes sure a month ends at the right time. don't worry about search method
+the only reason there's a nested if in the first one is because of a year change
+the third manages it being february and the nested if manages leap years
+and at the end of all of that it just increments day normally assuming we don't have a month change
+
+i don't think it's necessary to explain the remove method much, the logic behind it can be inferred by the logic of extend
+
+toString is self explanatory
+
+the if statements basically go down a priority of comparisons (if year are identical, decide by month, then by day)
+other's variable is first since the earliest date is greatest, which means the smaller number is actually greater
+basically if other.year = 12 but this.year = 1, this is greater and doing other.year - this.year would indicate that by returning positive 11
+
+search helps extend function and nothing else
+
+
+Task class:
+the code here is all pretty simple
+the most complex thing is the comparison which just involves doing this - other and calling the other compare method
